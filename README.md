@@ -125,7 +125,7 @@ Through this project, I practiced:
 **Lakshmi J L**
 
 - GitHub: [lakshmiabhi0469-byte](https://github.com/lakshmiabhi0469-byte)
-- LinkedIn: [Lakshmi J L](https://www.linkedin.com/in/lakshmi-j-l-jl-772b44369/)
+- LinkedIn: [https://www.linkedin.com/in/lakshmi-j-l-jl-772b4436](https://www.linkedin.com/in/lakshmi-j-l-jl-772b44369/)
 
 ---
 
